@@ -1,2 +1,2 @@
-[Install Java and Maven on Ubuntu](Install-Java-and-Maven)
+[Install Java and Maven](Install-Java-and-Maven)
 
