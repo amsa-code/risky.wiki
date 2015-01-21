@@ -1,7 +1,7 @@
-Given a point A and a point B we have timestamped vessel positions for vessels travelling from *close to* A to *close to* B. (*Close to* is really defined by the set of positions chosen and the perpendiculars described below).
+Given a point A and a point B we have timestamped vessel positions for vessels travelling from *close to* A to *close to* B. (*Close to* is really defined by the set of positions chosen and the boundary fragments described below).
 
-For both A and B we also have a heading corresponding to the angle of the perpendicular to the track at that point. We need to describe this perpendicular because if we are to appropriately aggregate the tracks into a route we need to accurately interpolate or extrapolate the start and end points of each vessel in terms of A and B. 
+For both A and B we also have a boundary fragment (perhaps a straight line for convenience) corresponding to the perpendicular to the route. We need to describe this perpendicular because if we are to appropriately resample and rescale the tracks into a route we need to accurately interpolate or extrapolate the start and end points of each vessel in terms of the positions on the A and B boundary fragments. 
 
 Choose a timestep say &delta;t (it might be 5 minutes).
 
-For a vessel V predict the time and position of the vessel as (t<sub>0</sub>, p<sub>0</sub>) on the A perpendicular
+For a vessel V predict the time and position of the vessel as (t<sub>0</sub>, p<sub>0</sub>) on the A boundary fragment. Translate all the positions in time so their origin is now t<sub>0</sub> and then adjust all the times so that the effective speed between each vessel position is a constant N knots (say N=10).
