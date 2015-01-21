@@ -6,7 +6,7 @@ Choose a timestep say &delta;t (it might be 5 minutes).
 
 For a vessel V predict the time and position of the vessel as (t<sub>0</sub>, p<sub>0</sub>) on the A boundary fragment. 
 
-Translate all the positions in time so their origin is now t<sub>0</sub> and then scale all the position times so that the time to travel from the A boundary fragment to the B boundary fragment is T seconds.
+Translate all the positions of V in time so their origin is now t<sub>0</sub>  (t := t - t<sub>0</sub>) and then scale all the position times so that the time to travel from the A boundary fragment to the B boundary fragment is T seconds.
 
 Now for i = 0 to trunc(T/&delta;t) predict the position of the vessel V (based on the translated and scaled times) at time i*&delta;t. That position is p<sub>i</sub>.
 
