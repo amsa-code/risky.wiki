@@ -1,3 +1,5 @@
+This is a draft algorithm for automatically extracting routes from vessel positions.
+
 Given a point A and a point B we have timestamped vessel positions for vessels travelling from *close to* A to *close to* B. (*Close to* is really defined by the set of positions chosen and the boundary fragments described below).
 
 For both A and B we also have a boundary fragment (perhaps a straight line for convenience) corresponding to the perpendicular to the route. We need to describe this perpendicular because if we are to appropriately time translate and time rescale the tracks into a route we need to accurately predict the start and end points of each vessel in terms of the positions on the A and B boundary fragments. 
